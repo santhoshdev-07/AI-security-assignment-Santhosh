@@ -1,0 +1,24 @@
+# Python virtual environments
+.venv/
+venv/
+.venv-*/
+**/.venv/
+**/venv/
+**/.venv-*/
+
+# Python bytecode and test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated Q1 SQLite database
+Problem-Statement-1/q1-books-api/books.db
